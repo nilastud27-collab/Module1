@@ -12,14 +12,7 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
-# 1. Take input from the user and convert it to an integer
-num = int(input("Enter a number: "))
-
-# 2. Check the remainder when divided by 2
-if num % 2 == 0:
-    print(f"{num} is Even")
-else:
-    print(f"{num} is Odd")
+<img width="286" height="183" alt="Screenshot 2026-12-12 104926" src="https://github.com/user-attachments/assets/65bc1245-4185-464b-80e2-394edf1e32d1" />
 
 ## Output
 <img width="337" height="223" alt="Screenshot 2026-12-12 104933" src="https://github.com/user-attachments/assets/2e255fee-4b96-4862-a0d2-e990c30ed431" />
